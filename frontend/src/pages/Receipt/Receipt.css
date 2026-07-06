@@ -1,0 +1,160 @@
+.pagina-comprobante {
+  min-height: 100vh;
+  background: #f0fdf4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem 1rem;
+  gap: 1.25rem;
+}
+
+.comprobante-cargando {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+}
+
+.tarjeta-comprobante {
+  background: white;
+  border-radius: 16px;
+  padding: 1.75rem 1.5rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.encabezado-comprobante {
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.encabezado-comprobante h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #15803d;
+  margin: 0 0 0.25rem;
+}
+
+.subtitulo-comprobante {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.metadata-comprobante {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.fila-metadata {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.valor-metadata {
+  font-weight: 600;
+  color: #111827;
+}
+
+.divisor-comprobante {
+  border: none;
+  border-top: 1.5px dashed #d1fae5;
+  margin: 0.75rem 0;
+}
+
+.items-comprobante {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.item-comprobante {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.nombre-item-comprobante {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #111827;
+}
+
+.calculo-item-comprobante {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.subtotal-item-comprobante {
+  font-weight: 600;
+  color: #374151;
+}
+
+.notas-comprobante {
+  font-size: 0.85rem;
+  color: #6b7280;
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+.total-comprobante {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #15803d;
+  margin: 0.5rem 0;
+}
+
+.agradecimiento-comprobante {
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin: 0.75rem 0 0;
+}
+
+.acciones-comprobante {
+  display: flex;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 420px;
+}
+
+.boton-imprimir {
+  flex: 1;
+  padding: 0.9rem;
+  border-radius: 12px;
+  border: 2px solid #15803d;
+  background: white;
+  color: #15803d;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.boton-nuevo-pedido {
+  flex: 1;
+  padding: 0.9rem;
+  border-radius: 12px;
+  border: none;
+  background: #15803d;
+  color: white;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+@media print {
+  .sin-impresion { display: none !important; }
+  .pagina-comprobante { background: white; padding: 0; }
+  .tarjeta-comprobante { box-shadow: none; border-radius: 0; }
+}

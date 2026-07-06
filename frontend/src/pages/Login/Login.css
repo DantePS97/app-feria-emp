@@ -1,0 +1,92 @@
+.contenedor-login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0fdf4;
+}
+
+.tarjeta-login {
+  background: white;
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 320px;
+}
+
+.titulo-login {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #15803d;
+  margin: 0 0 0.25rem;
+}
+
+.subtitulo-login {
+  color: #6b7280;
+  margin: 0 0 1.5rem;
+  font-size: 0.95rem;
+}
+
+.puntos-pin {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.punto {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2.5px solid #15803d;
+  background: transparent;
+  transition: background 0.15s;
+}
+
+.punto.relleno {
+  background: #15803d;
+}
+
+.error-login {
+  color: #dc2626;
+  font-size: 0.875rem;
+  margin: 0.25rem 0 0.5rem;
+}
+
+.grilla-pin {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.boton-pin {
+  height: 64px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  background: #f0fdf4;
+  color: #15803d;
+  cursor: pointer;
+  transition: background 0.1s, transform 0.1s;
+  touch-action: manipulation;
+}
+
+.boton-pin:active:not(:disabled) {
+  background: #bbf7d0;
+  transform: scale(0.95);
+}
+
+.boton-pin:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.boton-pin.vacio {
+  background: transparent;
+  cursor: default;
+}

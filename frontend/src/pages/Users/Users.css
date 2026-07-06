@@ -1,0 +1,233 @@
+.pagina-usuarios {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.encabezado-usuarios {
+  background: #15803d;
+  color: white;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: sticky;
+  top: 0;
+}
+
+.encabezado-usuarios h1 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.boton-volver-usuarios {
+  background: rgba(255,255,255,0.15);
+  border: none;
+  color: white;
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.boton-nuevo-usuario {
+  background: white;
+  color: #15803d;
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.exito-usuarios {
+  margin: 1rem 1.25rem 0;
+  background: #dcfce7;
+  color: #15803d;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.tarjeta-formulario-usuario {
+  background: white;
+  margin: 1rem 1.25rem;
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.titulo-formulario {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 0.5rem;
+}
+
+.etiqueta-campo {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 0.25rem;
+}
+
+.input-campo {
+  padding: 0.75rem;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  font-family: inherit;
+}
+
+.input-campo:focus {
+  border-color: #15803d;
+}
+
+.campo-pin {
+  letter-spacing: 0.3em;
+  font-size: 1.2rem;
+}
+
+.opciones-rol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.boton-rol {
+  padding: 0.7rem;
+  border-radius: 10px;
+  border: 2px solid #e5e7eb;
+  background: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: #374151;
+  transition: all 0.15s;
+}
+
+.boton-rol.seleccionado {
+  border-color: #15803d;
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+.error-formulario {
+  color: #dc2626;
+  font-size: 0.875rem;
+  margin: 0.25rem 0 0;
+}
+
+.acciones-formulario-usuarios {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.boton-cancelar-usuarios {
+  flex: 1;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: 1.5px solid #e5e7eb;
+  background: white;
+  color: #6b7280;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.boton-guardar-usuarios {
+  flex: 2;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: none;
+  background: #15803d;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.lista-usuarios {
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.tarjeta-usuario {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  transition: opacity 0.2s;
+}
+
+.tarjeta-usuario.inactivo {
+  opacity: 0.5;
+}
+
+.avatar-usuario {
+  font-size: 1.75rem;
+  width: 44px;
+  text-align: center;
+}
+
+.info-usuario {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nombre-usuario {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #111827;
+}
+
+.insignia-rol-usuario {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 20px;
+  width: fit-content;
+}
+
+.insignia-rol-usuario.admin {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.insignia-rol-usuario.vendor {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.boton-toggle-usuario {
+  padding: 0.4rem 0.85rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boton-toggle-usuario.activo {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.boton-toggle-usuario.inactivo {
+  background: #f3f4f6;
+  color: #9ca3af;
+}

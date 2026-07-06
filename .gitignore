@@ -1,0 +1,47 @@
+# Dependencias
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Compilados
+backend/dist/
+frontend/dist/
+
+# Base de datos (datos reales de la feria — no se sube al repo)
+backend/feria.db
+backend/feria.db-shm
+backend/feria.db-wal
+
+# Imágenes subidas por el usuario
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/src/uploads/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Scripts auxiliares de generación de documentos
+guia_gen.js
+ers_gen.js
+dds_gen.js
+slides_gen.js
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Cache de Claude
+.claude/

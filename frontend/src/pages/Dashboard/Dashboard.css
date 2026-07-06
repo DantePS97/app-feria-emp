@@ -1,0 +1,294 @@
+.pagina-dashboard {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.encabezado-dashboard {
+  background: #15803d;
+  color: white;
+  padding: 1rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titulo-dashboard {
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.usuario-dashboard {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+.acciones-encabezado-dashboard {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.boton-productos {
+  background: white;
+  color: #15803d;
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.boton-salir-dashboard {
+  background: rgba(255,255,255,0.15);
+  border: none;
+  color: white;
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.pestanas-dashboard {
+  display: flex;
+  gap: 0;
+  background: #e5e7eb;
+  margin: 1rem 1.25rem 0;
+  border-radius: 10px;
+  padding: 3px;
+}
+
+.pestana {
+  flex: 1;
+  padding: 0.6rem;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #6b7280;
+  transition: all 0.15s;
+}
+
+.pestana.activa {
+  background: white;
+  color: #15803d;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.grilla-resumen {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.875rem;
+  padding: 1rem 1.25rem;
+}
+
+.tarjeta-resumen {
+  background: white;
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.tarjeta-resumen.verde {
+  background: #f0fdf4;
+  border: 1.5px solid #86efac;
+}
+
+.tarjeta-resumen.roja {
+  background: #fef2f2;
+  border: 1.5px solid #fecaca;
+}
+
+.tarjeta-resumen.ancho-completo {
+  grid-column: 1 / -1;
+}
+
+.etiqueta-resumen {
+  font-size: 0.8rem;
+  color: #6b7280;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.valor-resumen {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #111827;
+}
+
+.item-sin-stock {
+  font-size: 0.875rem;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.seccion-vendedores {
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.tarjeta-vendedor {
+  background: white;
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.encabezado-tarjeta-vendedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.875rem;
+}
+
+.nombre-tarjeta-vendedor {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #111827;
+}
+
+.total-tarjeta-vendedor {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #15803d;
+}
+
+.estadisticas-vendedor {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.estadistica-vendedor {
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.etiqueta-estadistica-vendedor {
+  font-size: 0.72rem;
+  color: #6b7280;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.valor-estadistica-vendedor {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.lista-pedidos {
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sin-pedidos {
+  text-align: center;
+  color: #9ca3af;
+  padding: 2rem;
+}
+
+.tarjeta-pedido {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.tarjeta-pedido.anulado {
+  opacity: 0.55;
+}
+
+.encabezado-tarjeta-pedido {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.numero-pedido {
+  font-weight: 800;
+  font-size: 1rem;
+  color: #111827;
+}
+
+.estado-pedido {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+}
+
+.estado-pedido.confirmed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.estado-pedido.voided {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.vendedor-pedido {
+  font-size: 0.8rem;
+  color: #6b7280;
+  flex: 1;
+}
+
+.total-pedido {
+  font-weight: 800;
+  color: #15803d;
+  font-size: 1rem;
+}
+
+.lista-items-pedido {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.6rem;
+}
+
+.chip-item-pedido {
+  background: #f3f4f6;
+  border-radius: 6px;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.78rem;
+  color: #374151;
+}
+
+.pie-pedido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pago-pedido {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.boton-anular {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1.5px solid #fecaca;
+  border-radius: 8px;
+  padding: 0.3rem 0.75rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
